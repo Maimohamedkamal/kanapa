@@ -1,0 +1,20 @@
+.item img{
+    height: 200px;
+    width: 100px;
+    position: relative;
+}#imgcontain{
+    width: 30%;
+    height: 300px;
+    background-image: url('../image/kanapa1.webp');
+    background-size: cover;
+    background-position: center center;
+    
+    border: 2px solid gray;
+position: absolute;
+left: 35%;
+top: 15%;
+}.heart ,#stars i{
+    color: grey;
+}i{
+    cursor: pointer;
+}
